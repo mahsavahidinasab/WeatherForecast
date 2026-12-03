@@ -1,4 +1,4 @@
-# SkyCast — Weather Forecast App
+# Weather Forecast App
 
 A simple, responsive weather app built with React and the OpenWeatherMap API. Search for a city to see current conditions and a five-day forecast. Switch between Celsius and Fahrenheit.
 
